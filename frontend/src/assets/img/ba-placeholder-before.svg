@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 800" preserveAspectRatio="xMidYMid slice"><defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F4EFE8"/><stop offset="1" stop-color="#E7DFD3"/></linearGradient></defs>
+<rect width="640" height="800" fill="url(#g)"/><rect x="40" y="40" width="560" height="720" rx="18" fill="none" stroke="#C9AD84" stroke-width="2" stroke-dasharray="10 10" opacity=".7"/>
+<g transform="translate(320 250)" fill="none" stroke="#8A6A45" stroke-width="5" stroke-linejoin="round" opacity=".75"><rect x="-58" y="-38" width="116" height="84" rx="14"/><path d="M-26 -38l10-18h32l10 18"/><circle cx="0" cy="4" r="24"/></g>
+<text x="320" y="560" text-anchor="middle" font-family="Georgia, serif" font-size="30" fill="#1F3B35">Patient photo coming soon</text>
+<text x="320" y="598" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="16" letter-spacing="2" fill="#6F6962">SHARED WITH WRITTEN CONSENT</text></svg>

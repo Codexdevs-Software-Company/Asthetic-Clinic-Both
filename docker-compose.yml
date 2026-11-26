@@ -1,0 +1,16 @@
+# Local or single-server setup: MongoDB + the API. Build the frontend separately (see README).
+services:
+  mongo:
+    image: mongo:7
+    restart: unless-stopped
+    volumes: [mongo-data:/data/db]
+  api:
+    build: ./backend
+    restart: unless-stopped
+    depends_on: [mongo]
+    env_file: ./backend/.env
+    environment:
+      MONGODB_URI: mongodb://mongo:27017/clinic
+    ports: ["4000:4000"]
+volumes:
+  mongo-data:
