@@ -2,7 +2,7 @@
   "name": "clinic-appointment-system",
   "private": true,
   "scripts": {
-    "install:all": "npm --prefix backend install && npm --prefix frontend install",
+    "install:all": "npm --prefix backend install --omit=dev && npm --prefix frontend install --include=dev",
     "seed": "npm --prefix backend run seed",
     "create-admin": "npm --prefix backend run create-admin",
     "dev:api": "npm --prefix backend run dev",
