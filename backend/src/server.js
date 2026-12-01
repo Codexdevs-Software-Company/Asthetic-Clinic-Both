@@ -32,16 +32,21 @@
 // process.on("SIGINT", shutdown);
 // process.on("SIGTERM", shutdown);
 
+
+import dns from "node:dns";
+
 import { settings } from "./config/env.js";
 import { connectDb } from "./config/db.js";
 import { createApp } from "./app.js";
 
-// Connect to MongoDB before accepting requests.
-// The connection is established when the Vercel instance initializes.
+// Use Google's public DNS servers for MongoDB SRV lookups.
+dns.setServers(["8.8.8.8", "8.8.4.4"]);
+
+// Connect to MongoDB Atlas.
 await connectDb(settings.mongoUri);
 
-// Create the Express application using your existing configuration.
+// Create and export the Express application.
 const app = createApp();
 
-// Export Express app for Vercel.
 export default app;
+
