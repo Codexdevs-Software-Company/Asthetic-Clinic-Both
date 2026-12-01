@@ -10,12 +10,12 @@
     "node": ">=20.12"
   },
   "scripts": {
-    "start": "node src/server.js",
-    "dev": "node --watch src/server.js",
+    "start": "node src/dev.js",
+    "dev": "node --watch src/dev.js",
     "seed": "node scripts/seed.js",
     "create-admin": "node scripts/create-admin.js",
     "test": "node --test --test-concurrency=1 test/*.test.js"
-  },
+},
   "dependencies": {
     "bcryptjs": "^2.4.3",
     "cors": "^2.8.5",
