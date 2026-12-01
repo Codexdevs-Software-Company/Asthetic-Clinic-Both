@@ -46,7 +46,10 @@ dns.setServers(["8.8.8.8", "8.8.4.4"]);
 await connectDb(settings.mongoUri);
 
 // Create and export the Express application.
-const app = createApp();
+// const app = createApp();
+const app = createApp({
+  serveFrontend: settings.isProd
+});
 
 export default app;
 
