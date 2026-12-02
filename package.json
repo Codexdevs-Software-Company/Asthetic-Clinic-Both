@@ -1,3 +1,4 @@
+
 {
   "name": "clinic-appointment-system",
   "private": true,
@@ -11,8 +12,5 @@
     "build": "npm --prefix frontend run build",
     "hostinger:build": "npm run install:all && npm run build",
     "start": "npm --prefix backend start"
-  },
-  "dependencies": {
-    "mongodb": "^7.9.1"
   }
 }
