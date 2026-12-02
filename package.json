@@ -10,6 +10,6 @@
     "test": "npm --prefix backend test",
     "build": "npm --prefix frontend run build",
     "hostinger:build": "npm run install:all && npm run build",
-    "start": "npm --prefix backend start"
+    "start": "npm start"
   }
 }
